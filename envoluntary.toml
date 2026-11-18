@@ -3,6 +3,10 @@ pattern = "~/repos/isync(/.*)?"
 flake_reference = "~/repos/contributed-projects-flakes/isync"
 
 [[entries]]
+pattern = "~/repos/drs4eb(/.*)?"
+flake_reference = "~/repos/contributed-projects-flakes/drs4eb"
+
+[[entries]]
 pattern = "~/repos/musescore(/.*)?"
 flake_reference = "~/repos/contributed-projects-flakes/musescore"
 
